@@ -1,0 +1,97 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Responsive Food Menu</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+
+        body {
+            font-family: Arial;
+            background-color: lightyellow;
+            text-align: center;
+        }
+
+        h1 {
+            color: brown;
+        }
+
+        .menu {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .food {
+            background-color: white;
+            width: 200px;
+            padding: 15px;
+            border: 2px solid brown;
+            border-radius: 10px;
+        }
+
+        button {
+            background-color: orange;
+            padding: 10px;
+            border: none;
+        }
+
+        /* Responsive Design */
+
+        @media screen and (max-width: 600px) {
+
+            body {
+                background-color: lightpink;
+            }
+
+            .menu {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .food {
+                width: 80%;
+            }
+
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <h1>My Food Menu</h1>
+
+    <div class="menu">
+
+        <div class="food">
+            <h2>Pizza</h2>
+            <p>Price: Rs. 200</p>
+            <button>Order Now</button>
+        </div>
+
+        <div class="food">
+            <h2>Burger</h2>
+            <p>Price: Rs. 100</p>
+            <button>Order Now</button>
+        </div>
+
+        <div class="food">
+            <h2>Pasta</h2>
+            <p>Price: Rs. 150</p>
+            <button>Order Now</button>
+        </div>
+
+        <div class="food">
+            <h2>Sandwich</h2>
+            <p>Price: Rs. 80</p>
+            <button>Order Now</button>
+        </div>
+
+    </div>
+
+</body>
+</html>
