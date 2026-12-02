@@ -1,0 +1,101 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Cute Animal World</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background-color: lightpink;
+            text-align: center;
+        }
+
+        h1 {
+            color: deeppink;
+            animation: move 2s infinite alternate;
+        }
+
+        @keyframes move {
+            from {
+                transform: translateY(0px);
+            }
+            to {
+                transform: translateY(15px);
+            }
+        }
+
+        .container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .card {
+            background-color: white;
+            width: 220px;
+            padding: 15px;
+            margin: 15px;
+            border-radius: 15px;
+            transition: transform 0.5s;
+        }
+
+        .card:hover {
+            transform: scale(1.1);
+        }
+
+        img {
+            width: 180px;
+            height: 150px;
+            border-radius: 10px;
+            transition: transform 0.5s;
+        }
+
+        img:hover {
+            transform: rotate(5deg);
+        }
+
+        button {
+            background-color: hotpink;
+            color: white;
+            padding: 10px;
+            border: none;
+            border-radius: 10px;
+            transition: 0.5s;
+        }
+
+        button:hover {
+            background-color: purple;
+            transform: scale(1.1);
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <h1>Welcome to Cute Animal World</h1>
+
+    <div class="container">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1552053831-71594a27632d?w=400" alt="Cute Dog">
+
+            <h2>Lovely Dog</h2>
+            <p>Your best and loyal friend!</p>
+            <button>Know More</button>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1585110396000-c9ffd4e4b308?w=400" alt="Cute Rabbit">
+
+            <h2>Sweet Rabbit</h2>
+            <p>Small, cute and fluffy!</p>
+            <button>Know More</button>
+        </div>
+
+    </div>
+
+</body>
+</html>
