@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+.ball{
+    height:100px;
+    width:100px;
+    background-color:yellow;
+    border-radius:50%;
+    margin:0;
+    display:flex;
+    align-content:center;
+    justify-content:center;
+    position:absolute;
+     animation-name:animation1;
+             animation-duration:3s;
+            animation-timing-function:3s;
+            animation-delay:1ms;
+            animation-iteration-count: infinite; 
+             animation-direction: reverse; 
+
+            }
+@keyframes animation1{
+        0%{
+            top:0px;
+            left:0px;
+        }
+        20%{
+         top:500px;
+         left:150px;
+         bottom:0px;
+        }
+        40%{
+            top:0px;
+            bottom:500px;
+            left:250px;
+        }
+        60%{
+            top:500px;
+            bottom:0px;
+            left:350px;
+        }
+        80%{
+            top:0px;
+            bottom:500px;
+            left:450px;
+        }
+        100%{
+          top:250px;
+          bottom:250px;
+          left:250px;
+          right:250px;
+        }
+    }
+    </style>
+</head>
+<body>
+    <div class="ball"></div>
+    
+</body>
+</html>
