@@ -1,0 +1,101 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Webpage</title>
+
+    <style>
+
+        body {
+            font-family: Arial;
+            background-color: lightblue;
+            text-align: center;
+        }
+
+        h1 {
+            color: darkblue;
+        }
+
+        /* Pseudo-element before */
+        h1::before {
+           
+            color: orange;
+        }
+
+        /* Pseudo-element after */
+        h1::after {
+            
+            color: orange;
+        }
+
+        .box {
+            background-color: white;
+            width: 300px;
+            margin: 20px auto;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        /* Pseudo-class hover */
+        button:hover {
+            background-color: green;
+            color: white;
+        }
+
+        /* Pseudo-class first-child */
+        li:first-child {
+            color: red;
+        }
+
+        /* Pseudo-class nth-child */
+        li:nth-child(2) {
+            color: blue;
+        }
+
+        /* Pseudo-element before */
+        li::before {
+            color:red;
+        }
+
+        /* Pseudo-element after */
+        p::after {
+          
+            color: green;
+        }
+
+        button {
+            padding: 10px;
+            background-color: orange;
+            border: none;
+            cursor: pointer;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <h1>Student Information</h1>
+
+    <div class="box">
+
+        <h2>My Profile</h2>
+
+        <p>Name: Ojasvi</p>
+        <p>Course: B.Tech CSE</p>
+        <p>Semester: First</p>
+
+        <h3>My Subjects</h3>
+
+        <ul>
+            <li>Computer Science</li>
+            <li>Mathematics</li>
+            <li>Programming in C</li>
+        </ul>
+
+        <button>Click Me</button>
+
+    </div>
+
+</body>
+</html>
