@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Student Registration Form</h1>
+   <form>
+        <label>Full Name:</label>
+        <input type="Full Name">
+         <br>
+         <br>
+  
+        <label>Roll Number:</label>
+        <input type="Roll Number">
+        <br>
+        <br>
+              
+        <label>Email:</label>
+        <input type="Email">
+        <br>
+        <br>
+        <label>Phone Number:</label>
+        <input type="tel" name="Phone Number" required maxlength="10">
+        <br>
+        <br>
+        <label>Age:</label>
+        <input type="number" name="Age" required min="17" max="25">
+         <br>
+         <br>
+        <label>Date of Birth:</label>
+        <input type="date" name="dob" required>
+        <br>
+        <br>
+        <label>Gender:</label>
+        <input type="radio" name="gender" value="male" required> Male
+        <input type="radio" name="gender" value="female"> Female
+        <input type="radio" name="gender" value="other"> Other
+        <br>
+        <br>
+        <label>Course:</label>
+        <select name="course" required>
+            <option value="">--Select Course--</option>
+            <option value="btech-cse">B.Tech CSE</option>
+            <option value="btech-it">B.Tech IT</option>
+            <option value="btech-ece">B.Tech ECE</option>
+        </select>
+        <br>
+        <br>
+        <label>Semester:</label>
+        <input type="number" name="semester" required min="1" max="8">
+        <br>
+        <br>
+        <label>Password:</label>
+        <input type="password" name="password" required  minlength="8"  maxlength="20">
+        <br>
+        <br>
+        <label>Address:</label>
+        <textarea name="address" required></textarea>
+        <br>
+        <br>
+        <input type="checkbox" name="agree" required>
+        <label>I confirm that the information provided is correct.</label>
+        <br>
+        <br>
+         <input type="submit" value="Register">
+        <input type="reset" value="Reset">
+
+    </form>
+
+</body>
+</html>
