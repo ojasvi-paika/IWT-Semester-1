@@ -1,0 +1,91 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Profile</title>
+
+    <style>
+        /* Element Selector */
+        body {
+            font-family: Arial;
+            background-color: lightblue;
+            color: black;
+        }
+
+        /* Class Selector */
+        .profile {
+            background-color: white;
+            padding: 20px;
+            margin: 30px;
+            border-radius: 10px;
+        }
+
+        /* ID Selector */
+        #student {
+            border: 3px solid navy;
+        }
+
+        /* Attribute Selector */
+        input[type="text"] {
+            padding: 10px;
+            border: 2px solid blue;
+        }
+
+        /* Combined Selector */
+        .profile h2 {
+            color: darkblue;
+        }
+
+        /* Multiple Selector */
+        h1, h3 {
+            color: green;
+        }
+
+        /* Specificity */
+        p {
+            color: black;
+        }
+
+        .highlight {
+            color: red;
+        }
+
+        #student .highlight {
+            color: purple;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Student Profile</h1>
+    </header>
+
+    <div class="profile" id="student">
+
+        <h2>Ojasvi Paika</h2>
+
+        <p>Course: B.Tech CSE</p>
+        <p>Semester: First</p>
+        
+
+        <h3>Enter Your Name</h3>
+        <input type="text" placeholder="Enter name">
+
+        <h3>My Skills</h3>
+        <ul>
+            <li>C Programming</li>
+            <li>HTML</li>
+            <li>CSS</li>
+        </ul>
+
+        <p class="highlight">
+            Welcome to my student profile!
+        </p>
+
+    </div>
+
+</body>
+</html>
