@@ -1,0 +1,134 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Portal</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background: beige;
+            margin: 0;
+        }
+
+        header {
+            background: blue;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            background:  blue;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            margin: 12px;
+        }
+
+        .container {
+            padding: 25px;
+        }
+
+        .card {
+            background: white;
+            padding: 20px;
+            margin: 15px 0;
+            border-radius: 8px;
+        }
+
+        button {
+            background: #2563eb;
+            color: white;
+            padding: 10px;
+            border: none;
+            border-radius: 5px;
+        }
+
+        input, textarea, select {
+            padding: 10px;
+            width: 90%;
+            margin: 8px 0;
+        }
+
+        footer {
+            background: #172554;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>College Student Portal</h1>
+    <p>B.Tech CSE | Semester 1</p>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#subjects">Subjects</a>
+    <a href="#attendance">Attendance</a>
+    <a href="#feedback">Feedback</a>
+</nav>
+
+<div class="container">
+
+    <div class="card" id="home">
+        <h2>Welcome, Student!</h2>
+        <p>Course: B.Tech Computer Science</p>
+        <p>Semester: First</p>
+        <p>Academic Year: 2026-27</p>
+    </div>
+
+    <div class="card" id="subjects">
+        <h2>My Subjects</h2>
+        <ul>
+            <li>Programming in C</li>
+            <li>Engineering Mathematics</li>
+            <li>Engineering Physics</li>
+            <li>Basic Electrical Engineering</li>
+            <li>Engineering Graphics</li>
+        </ul>
+    </div>
+
+    <div class="card" id="attendance">
+        <h2>Attendance</h2>
+        <p>C Programming: 90%</p>
+        <p>Mathematics: 85%</p>
+        <p>Physics: 80%</p>
+    </div>
+
+    <div class="card">
+        <h2>Student Feedback Form</h2>
+
+        <form>
+            <input type="text" placeholder="Enter Name" required><br>
+            <input type="email" placeholder="Enter Email" required><br>
+
+            <select required>
+                <option value="">Select Subject</option>
+                <option>C Programming</option>
+                <option>Mathematics</option>
+                <option>Physics</option>
+            </select><br>
+
+            <textarea placeholder="Enter Feedback"></textarea><br>
+
+            <button type="submit">Submit</button>
+        </form>
+    </div>
+
+</div>
+
+<footer>
+    <p>© 2026 College Student Portal</p>
+</footer>
+
+</body>
+</html>
